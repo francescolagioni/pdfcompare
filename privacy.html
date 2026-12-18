@@ -6,7 +6,7 @@
 <!-- REMOVE THIS LINE ON LAUNCH DAY -->
 <meta name="robots" content="noindex">
 <title>Privacy — PDF Compare Offline</title>
-<meta name="description" content="PDF Compare Offline collects nothing and sends nothing. It has no network access.">
+<meta name="description" content="PDF Compare Offline, on Mac and iPad, collects nothing and sends nothing. Your documents stay on your device.">
 <link rel="canonical" href="https://francescolagioni.github.io/pdfcompare/privacy.html">
 <link rel="icon" href="images/icon.png">
 <link rel="stylesheet" href="style.css">
@@ -29,29 +29,44 @@
 <main class="wrap">
   <div class="hero narrow">
     <p class="eyebrow">Privacy</p>
-    <h1>Nothing leaves your Mac</h1>
-    <p class="lede">The app collects nothing, sends nothing and stores nothing about you. This page exists because Apple requires one, not because there is much to disclose.</p>
+    <h1>Nothing leaves your Mac or your iPad</h1>
+    <p class="lede">The app collects nothing, sends nothing and stores nothing about you, on Mac and on iPad. This page exists because Apple requires one, not because there is much to disclose.</p>
   </div>
 
   <section>
     <div class="narrow">
       <h2>The app</h2>
-      <p class="muted">PDF Compare Offline runs in Apple's sandbox with both incoming and outgoing network access switched off. It cannot connect to the internet, so your documents cannot leave your Mac through it — by design rather than by promise.</p>
-      <p class="muted">There is no account, no sign-in, no analytics, no crash reporting and no advertising. The app reads the files you open and their modification dates, which it uses to suggest which of the two is the newer version. It writes only where you tell it to: the report you export, in the folder you chose.</p>
+      <p class="muted">There is no account, no sign-in, no analytics, no crash reporting, no tracking and no advertising, on either device. The app's privacy manifest declares no collected data and no tracking.</p>
+      <p class="muted">It reads the PDFs you choose and their modification dates, which it uses to suggest which of the two is the newer version and prints on the report. It keeps a few settings of its own on the device (whether you have finished a comparison yet, a count of finished comparisons used to decide when to ask for a rating, on Mac the folder you last exported to, on iPad whether the file picker was open, and a note that Pro is unlocked so it keeps working offline). None of it is about you or your documents. It writes only where you tell it to: the report you export, in the place you chose.</p>
+
+      <h3 style="margin-top:40px">On Mac</h3>
+      <p class="muted">PDF Compare Offline runs in Apple's sandbox with both incoming and outgoing network access switched off. It cannot connect to the internet, so your documents cannot leave your Mac through it — by design rather than by promise. <b>PDF Compare Offline Help</b> and <b>Privacy Policy</b>, in the Help menu, open these pages in your web browser, not in the app.</p>
     </div>
     <div class="ent">
       <div class="ent-head">macOS sandbox · requested entitlements</div>
       <div class="ent-row"><b>network.client</b><span>absent</span></div>
       <div class="ent-row"><b>network.server</b><span>absent</span></div>
       <div class="ent-row"><b>user account</b><span>none</span></div>
-      <div class="ent-row"><b>file.user-selected</b><span>only the PDFs you open</span></div>
+      <div class="ent-row"><b>file.user-selected</b><span>only the PDFs you open and the report you save</span></div>
+    </div>
+    <div class="narrow">
+      <h3 style="margin-top:40px">On iPad</h3>
+      <p class="muted">The iPad app makes no network connections of its own. The only addresses it knows are this site's guide and privacy page, shown in a Safari view inside the app when you tap their links; apart from purchases, which Apple's App Store handles, loading them is the only time the web is involved, and it is the same as visiting this site.</p>
+      <p class="muted">When you choose or share a PDF, the app works on its own copy, kept in its private storage on the iPad. It never edits your original. The copies are deleted when you start a new comparison, and at the latest the next time the app starts.</p>
+    </div>
+    <div class="ent">
+      <div class="ent-head">Privacy manifest · Mac and iPad</div>
+      <div class="ent-row"><b>collected data</b><span>none</span></div>
+      <div class="ent-row"><b>tracking</b><span>no · no tracking domains</span></div>
+      <div class="ent-row"><b>file timestamps (C617.1; Mac also 3B52.1)</b><span>modification date of the PDFs you open or drop</span></div>
+      <div class="ent-row"><b>user defaults (CA92.1)</b><span>the app's own settings, on the device</span></div>
     </div>
   </section>
 
   <section>
     <div class="narrow">
       <h2>The purchase</h2>
-      <p class="muted">The one-time unlock is handled entirely by Apple through the App Store. I never see your name, your email address or your payment details. The app asks Apple whether this Apple Account owns the unlock, and Apple answers yes or no.</p>
+      <p class="muted">The one-time Pro unlock is handled entirely by Apple through the App Store, on Mac and on iPad. I never see your name, your email address or your payment details. The app asks Apple whether this Apple Account owns the unlock, and Apple answers yes or no. Restore Purchases asks the same question again.</p>
 
       <h2 style="margin-top:56px">This website</h2>
       <p class="muted">These pages are hosted on GitHub Pages. They load no fonts, scripts, trackers or images from other companies, and set no cookies. GitHub records server logs, including IP addresses, as any web host does; that is covered by GitHub's privacy statement.</p>
@@ -61,7 +76,7 @@
 
       <h2 style="margin-top:56px">Contact</h2>
       <p class="muted">Corrado Lagioni, Desenzano del Garda, Italy. Questions about this page go to the <a href="support.html">support address</a>.</p>
-      <p class="small muted">Last updated: September 2026.</p>
+      <p class="small muted">Last updated: December 2026.</p>
     </div>
   </section>
 </main>
