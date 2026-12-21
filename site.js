@@ -1,5 +1,5 @@
 // LAUNCH DAY: paste the Mac App Store URL here; every Download button picks it up.
-var APP_STORE_URL = "";
+var APP_STORE_URL = "https://apps.apple.com/app/id6812757726";
 
 (function () {
   if (APP_STORE_URL) {

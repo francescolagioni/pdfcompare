@@ -1,7 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://francescolagioni.github.io/pdfcompare/</loc><lastmod>2026-12-18</lastmod><priority>1.0</priority></url>
-  <url><loc>https://francescolagioni.github.io/pdfcompare/guide.html</loc><lastmod>2026-09-16</lastmod><priority>0.7</priority></url>
-  <url><loc>https://francescolagioni.github.io/pdfcompare/support.html</loc><lastmod>2026-12-18</lastmod><priority>0.5</priority></url>
-  <url><loc>https://francescolagioni.github.io/pdfcompare/privacy.html</loc><lastmod>2026-12-18</lastmod><priority>0.3</priority></url>
+  <url><loc>https://francescolagioni.github.io/pdfcompare/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://francescolagioni.github.io/pdfcompare/apps.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://francescolagioni.github.io/pdfcompare/guide.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://francescolagioni.github.io/pdfcompare/support.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://francescolagioni.github.io/pdfcompare/privacy.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://francescolagioni.github.io/pdfcompare/compare-two-pdfs-on-mac-offline.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://francescolagioni.github.io/pdfcompare/compare-pdf-versions-without-acrobat.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://francescolagioni.github.io/pdfcompare/find-differences-between-two-pdf-files.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://francescolagioni.github.io/pdfcompare/compare-pdfs-on-ipad-and-iphone.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://francescolagioni.github.io/pdfcompare/compare-confidential-pdfs-without-uploading.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://francescolagioni.github.io/pdfcompare/it/confrontare-due-pdf-su-mac-offline.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://francescolagioni.github.io/pdfcompare/it/confrontare-versioni-pdf-senza-acrobat.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://francescolagioni.github.io/pdfcompare/it/trovare-differenze-tra-due-pdf.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://francescolagioni.github.io/pdfcompare/it/confrontare-pdf-su-ipad-e-iphone.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://francescolagioni.github.io/pdfcompare/it/confrontare-pdf-riservati-senza-caricarli.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://francescolagioni.github.io/pdfcompare/de/zwei-pdfs-vergleichen-mac-offline.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://francescolagioni.github.io/pdfcompare/de/pdf-versionen-vergleichen-ohne-acrobat.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://francescolagioni.github.io/pdfcompare/de/unterschiede-zwischen-zwei-pdf-dateien-finden.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://francescolagioni.github.io/pdfcompare/de/pdfs-vergleichen-ipad-iphone.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://francescolagioni.github.io/pdfcompare/de/vertrauliche-pdfs-vergleichen-ohne-upload.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://francescolagioni.github.io/pdfcompare/fr/comparer-deux-pdf-sur-mac-hors-ligne.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://francescolagioni.github.io/pdfcompare/fr/comparer-versions-pdf-sans-acrobat.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://francescolagioni.github.io/pdfcompare/fr/trouver-differences-entre-deux-pdf.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://francescolagioni.github.io/pdfcompare/fr/comparer-pdf-ipad-iphone.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://francescolagioni.github.io/pdfcompare/fr/comparer-pdf-confidentiels-sans-envoi.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://francescolagioni.github.io/pdfcompare/es/comparar-dos-pdf-en-mac-sin-conexion.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://francescolagioni.github.io/pdfcompare/es/comparar-versiones-pdf-sin-acrobat.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://francescolagioni.github.io/pdfcompare/es/encontrar-diferencias-entre-dos-pdf.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://francescolagioni.github.io/pdfcompare/es/comparar-pdf-en-ipad-y-iphone.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://francescolagioni.github.io/pdfcompare/es/comparar-pdf-confidenciales-sin-subirlos.html</loc><lastmod>2026-12-21</lastmod></url>
 </urlset>

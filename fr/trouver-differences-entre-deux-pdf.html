@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trouver les différences entre deux fichiers PDF — PDF Compare Offline</title>
+<meta name="description" content="Voyez exactement ce qui a changé entre deux fichiers PDF : chaque mot inséré, supprimé et reformulé, les pages insérées et supprimées, et les changements sur les pages numérisées.">
+<link rel="canonical" href="https://francescolagioni.github.io/pdfcompare/fr/trouver-differences-entre-deux-pdf.html">
+<link rel="alternate" hreflang="en" href="https://francescolagioni.github.io/pdfcompare/find-differences-between-two-pdf-files.html">
+<link rel="alternate" hreflang="it" href="https://francescolagioni.github.io/pdfcompare/it/trovare-differenze-tra-due-pdf.html">
+<link rel="alternate" hreflang="de" href="https://francescolagioni.github.io/pdfcompare/de/unterschiede-zwischen-zwei-pdf-dateien-finden.html">
+<link rel="alternate" hreflang="fr" href="https://francescolagioni.github.io/pdfcompare/fr/trouver-differences-entre-deux-pdf.html">
+<link rel="alternate" hreflang="es" href="https://francescolagioni.github.io/pdfcompare/es/encontrar-diferencias-entre-dos-pdf.html">
+<link rel="alternate" hreflang="x-default" href="https://francescolagioni.github.io/pdfcompare/find-differences-between-two-pdf-files.html">
+<link rel="icon" href="../images/icon.png">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"PDF Compare Offline","applicationCategory":"BusinessApplication","operatingSystem":"macOS 14, iPadOS 17, iOS 17","url":"https://francescolagioni.github.io/pdfcompare/","downloadUrl":"https://apps.apple.com/app/id6812757726","inLanguage":"fr","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Corrado Lagioni"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Pourquoi une page entière est-elle marquée comme modifiée ?","acceptedAnswer":{"@type":"Answer","text":"En général, la page a été réexportée par un autre programme, sa taille a changé, ou elle n’a pas de couche de texte et est comparée comme une image."}},{"@type":"Question","name":"Puis-je ignorer les en-têtes et les numéros de page ?","acceptedAnswer":{"@type":"Answer","text":"Les en-têtes et pieds de page répétés sont retirés automatiquement. Sur Mac et iPad, vous pouvez aussi marquer toute autre zone à ignorer."}},{"@type":"Question","name":"Y a-t-il une limite de pages ?","acceptedAnswer":{"@type":"Answer","text":"Pas dans Pro. Dans la version gratuite, les documents jusqu’à 10 pages sur Mac et 20 sur iPad et iPhone se comparent et s’exportent intégralement ; les plus longs s’arrêtent à la cinquième page modifiée."}}]}
+</script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="../index.html"><img src="../images/icon.png" alt=""> PDF Compare Offline</a>
+    <nav>
+      <a href="../guide.html">Guide (EN)</a>
+      <a href="../support.html">Assistance (EN)</a>
+      <button class="ghost" id="theme" type="button">Sombre</button>
+      <a class="btn" href="https://apps.apple.com/app/id6812757726" data-store>Télécharger</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <article class="article narrow">
+    <div class="hero">
+      <p class="eyebrow">PDF Compare Offline</p>
+      <h1>Trouver les différences entre deux fichiers PDF</h1>
+      <p class="lede">Placez les deux fichiers dans PDF Compare Offline : l’app marque chaque mot ajouté, supprimé ou reformulé, chaque page insérée ou supprimée et les changements sur les pages numérisées.</p>
+      <p class="langs"><a href="https://francescolagioni.github.io/pdfcompare/find-differences-between-two-pdf-files.html" hreflang="en" lang="en">English</a><a href="https://francescolagioni.github.io/pdfcompare/it/trovare-differenze-tra-due-pdf.html" hreflang="it" lang="it">Italiano</a><a href="https://francescolagioni.github.io/pdfcompare/de/unterschiede-zwischen-zwei-pdf-dateien-finden.html" hreflang="de" lang="de">Deutsch</a><span>Français</span><a href="https://francescolagioni.github.io/pdfcompare/es/encontrar-diferencias-entre-dos-pdf.html" hreflang="es" lang="es">Español</a></p>
+    </div>
+    <p>La comparaison porte sur le document entier, pas page par page. Quand quelqu’un ajoute un paragraphe page 3, tout ce qui suit descend de quelques lignes ; l’app reconnaît que les pages suivantes contiennent toujours le même texte et signale le changement uniquement page 3.</p>
+
+    <h2>Étape par étape</h2>
+    <ol class="steps">
+      <li>Ouvrez les deux versions dans l’app (glissez-les sur Mac ou iPad, ou <b>Choisir les deux fichiers…</b> sur iPad et iPhone).</li>
+      <li>Commencez par le résumé : il compte les pages qui ont gagné du texte, en ont perdu, ont été réécrites ou insérées.</li>
+      <li>Ouvrez une page. Les mots ajoutés sont en vert, les supprimés en rouge, les reformulés en orange.</li>
+      <li>Cherchez un mot dans les deux versions à la fois, par exemple le nom d’une partie ou un montant.</li>
+      <li>Exportez le rapport si quelqu’un d’autre doit voir la liste.</li>
+    </ol>
+
+    <h2>Pages numérisées</h2>
+    <p>Une page sans couche de texte est comparée comme une image. Les numérisations de travers sont d’abord redressées l’une par rapport à l’autre, si bien qu’une page passée dans le scanner avec une légère inclinaison n’est pas signalée comme entièrement modifiée.</p>
+
+    <h2>Ce qu’elle ne fait pas</h2>
+    <ul class="plain">
+      <li>Le texte déplacé qui n’a pas changé n’est pas signalé.</li>
+      <li>Pas d’OCR : les mots des pages numérisées ne peuvent pas être recherchés.</li>
+      <li>Il montre les différences ; il ne fusionne pas les deux versions.</li>
+    </ul>
+
+    <h2>Questions</h2>
+    <details>
+      <summary>Pourquoi une page entière est-elle marquée comme modifiée ?</summary>
+      <p>En général, la page a été réexportée par un autre programme, sa taille a changé, ou elle n’a pas de couche de texte et est comparée comme une image.</p>
+    </details>
+    <details>
+      <summary>Puis-je ignorer les en-têtes et les numéros de page ?</summary>
+      <p>Les en-têtes et pieds de page répétés sont retirés automatiquement. Sur Mac et iPad, vous pouvez aussi marquer toute autre zone à ignorer.</p>
+    </details>
+    <details>
+      <summary>Y a-t-il une limite de pages ?</summary>
+      <p>Pas dans Pro. Dans la version gratuite, les documents jusqu’à 10 pages sur Mac et 20 sur iPad et iPhone se comparent et s’exportent intégralement ; les plus longs s’arrêtent à la cinquième page modifiée.</p>
+    </details>
+
+    <div class="note a">
+      <p>PDF Compare Offline se télécharge gratuitement sur l’App Store pour Mac, iPad et iPhone.</p>
+      <div class="cta-row"><a class="btn btn-lg" href="https://apps.apple.com/app/id6812757726" data-store>Ouvrir dans l’App Store</a></div>
+    </div>
+
+    <h2>Autres questions</h2>
+    <ul class="related">
+      <li><a href="https://francescolagioni.github.io/pdfcompare/fr/comparer-deux-pdf-sur-mac-hors-ligne.html">Comparer deux PDF sur Mac, hors ligne</a></li>
+      <li><a href="https://francescolagioni.github.io/pdfcompare/fr/comparer-versions-pdf-sans-acrobat.html">Comparer des versions de PDF sans Acrobat</a></li>
+      <li><a href="https://francescolagioni.github.io/pdfcompare/fr/comparer-pdf-ipad-iphone.html">Comparer deux PDF sur iPad et iPhone</a></li>
+      <li><a href="https://francescolagioni.github.io/pdfcompare/fr/comparer-pdf-confidentiels-sans-envoi.html">Comparer des PDF confidentiels sans les téléverser</a></li>
+    </ul>
+  </article>
+</main>
+<footer>
+  <div class="wrap">
+    <span>© 2026 Corrado Lagioni</span>
+    <a href="../index.html">Accueil</a>
+    <a href="../guide.html">Guide (EN)</a>
+    <a href="../support.html">Assistance (EN)</a>
+    <a href="../privacy.html">Confidentialité</a>
+    <a href="../apps.html">Lagioni Apps</a>
+    <span class="muted">Sans lien avec Adobe ni Apple.</span>
+  </div>
+</footer>
+<script src="../site.js"></script>
+</body>
+</html>
