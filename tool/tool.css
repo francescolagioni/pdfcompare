@@ -1,0 +1,47 @@
+/* Free browser tool: two slots and an inline redline. Uses the site's variables. */
+.cmp { margin: 8px 0 40px; }
+.slots { display: grid; grid-template-columns: minmax(0,1fr) auto minmax(0,1fr); gap: 12px; align-items: stretch; }
+.slot { position: relative; display: flex; flex-direction: column; gap: 6px; padding: 18px 18px 16px; min-height: 150px;
+        background: var(--win); border: 1.5px dashed var(--line); border-radius: 12px; cursor: pointer; }
+.slot:hover, .slot.over { border-color: var(--link); }
+.slot.over { background: color-mix(in srgb, var(--link) 8%, var(--win)); }
+.slot:focus-within { outline: 3px solid var(--link); outline-offset: 2px; }
+.slot input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.slot-k { font: 600 12px/1 var(--sans); text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+.slot-btn { align-self: flex-start; margin-top: 10px; background: var(--sel); color: #fff; font-weight: 600; font-size: 15px;
+            padding: 8px 14px; border-radius: 8px; }
+.slot-hint { font-size: 14px; color: var(--muted); }
+.slot-file { margin-top: auto; font-size: 14px; font-weight: 600; color: var(--ink); overflow-wrap: anywhere; }
+.slot.full { border-style: solid; border-color: var(--link); }
+.slot.full .slot-btn { background: transparent; color: var(--link); padding: 0; }
+.slot.full .slot-hint { display: none; }
+.slot.bad { border-color: #C0392B; }
+.slot.bad .slot-file { color: #C0392B; }
+.swap { align-self: center; width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line); background: var(--pane);
+        color: var(--ink); font-size: 18px; cursor: pointer; }
+.swap:hover { border-color: var(--link); color: var(--link); }
+.cmp-result:empty { display: none; }
+.cmp-result { margin-top: 24px; border-top: 2px solid var(--ink); padding-top: 14px; outline: none; }
+.cmp-sum { font-size: 20px; font-weight: 650; color: var(--ink); margin: 0 0 8px; max-width: none; }
+.cmp-page { font: 600 12px/1 var(--sans); text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin: 26px 0 8px; }
+.chg { display: grid; grid-template-columns: 7.5em minmax(0,1fr); gap: 12px; padding: 10px 0; border-top: 1px solid var(--line); }
+.chg-k { font-size: 13px; font-weight: 600; color: var(--muted); padding-top: 3px; }
+.chg-add .chg-k { color: #1E7B3A; } .chg-del .chg-k { color: #B3261E; } .chg-mod .chg-k { color: #A15C00; }
+.rl { margin: 0; max-width: none; font-family: Georgia, "Times New Roman", serif; font-size: 17px; line-height: 1.55; overflow-wrap: anywhere; }
+.rl del { color: #B3261E; text-decoration: line-through 1.5px; background: rgba(179,38,30,.08); }
+.rl ins { color: #1E7B3A; text-decoration: underline 1.5px; text-underline-offset: 3px; background: rgba(30,123,58,.08); }
+.cmp-limit { margin: 22px 0 0; padding: 12px 0 0; border-top: 1px solid var(--line); font-size: 15px; max-width: none; }
+.small { font-size: 14px; }
+@media (prefers-color-scheme: dark) {
+  .rl del { color: #FF8A80; } .rl ins { color: #7EE2A0; }
+  .chg-add .chg-k { color: #7EE2A0; } .chg-del .chg-k { color: #FF8A80; } .chg-mod .chg-k { color: #FFC266; }
+  .slot.bad { border-color: #FF8A80; } .slot.bad .slot-file { color: #FF8A80; }
+}
+@media (max-width: 640px) {
+  .slots { grid-template-columns: 1fr; }
+  .swap { justify-self: center; transform: rotate(90deg); }
+  .slot { min-height: 0; }
+  .chg { grid-template-columns: 1fr; gap: 2px; }
+}
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.cmp-note { font-size: 14px; color: var(--muted); margin: 0 0 6px; max-width: none; }
